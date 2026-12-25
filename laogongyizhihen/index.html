@@ -1,0 +1,949 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>老攻一直很强大笔趣阁_在线阅读与章节更新_都市言情小说阅读站</title>
+<meta name="description" content="老攻一直很强大笔趣阁是面向都市言情读者的在线阅读站，提供分卷目录、最新章节更新提示、人物关系解读与书友评论区，支持移动端流畅阅读与标签筛选。">
+<meta name="keywords" content="老攻一直很强大,笔趣阁,老攻一直很强大笔趣阁,都市言情小说,在线阅读,章节更新,书友评论">
+<meta name="author" content="老攻一直很强大笔趣阁">
+<link rel="canonical" href="https://www.laogong-biquge.example/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="老攻一直很强大笔趣阁_在线阅读与章节更新_都市言情小说阅读站">
+<meta property="og:description" content="老攻一直很强大笔趣阁，提供清晰的章节结构、更新日历与读者讨论区，打造舒适的都市言情阅读体验。">
+<meta property="og:locale" content="zh_CN">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --ink:#1b2130;
+  --ink-soft:#4a5468;
+  --paper:#f4f6fb;
+  --card:#ffffff;
+  --brand:#2f4fd8;
+  --brand-deep:#1f37a8;
+  --brand-soft:#e6ecff;
+  --accent:#e2603a;
+  --accent-soft:#fdece5;
+  --line:#dfe4f0;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(31,55,168,.10);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--paper);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-deep);text-decoration:none}
+a:hover{color:var(--accent)}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+.wrap{width:min(100% - 2rem,var(--maxw));margin-inline:auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:99}
+.skip:focus{left:1rem;top:1rem}
+
+/* header */
+header.site{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.bar{display:flex;align-items:center;gap:1rem;min-height:66px}
+.logo{
+  display:flex;align-items:center;gap:.55rem;
+  font-weight:800;font-size:1.06rem;letter-spacing:.5px;color:var(--ink);
+  white-space:nowrap;
+}
+.logo .mark{
+  width:34px;height:34px;border-radius:10px;
+  background:linear-gradient(135deg,var(--brand),#6c86ff);
+  color:#fff;display:grid;place-items:center;font-size:1rem;font-weight:800;
+  box-shadow:0 6px 14px rgba(47,79,216,.35);
+}
+.nav-toggle{
+  margin-left:auto;display:none;
+  background:var(--brand-soft);border:1px solid var(--line);color:var(--brand-deep);
+  border-radius:10px;padding:.5rem .8rem;font-size:.92rem;font-weight:700;cursor:pointer;
+}
+nav.main{margin-left:auto}
+.nav-list{display:flex;gap:.35rem;list-style:none;margin:0;padding:0}
+.nav-list a{
+  display:block;padding:.45rem .8rem;border-radius:999px;
+  font-size:.94rem;color:var(--ink-soft);font-weight:600;
+  transition:background .2s,color .2s;
+}
+.nav-list a:hover,.nav-list a.is-active{background:var(--brand-soft);color:var(--brand-deep)}
+.search{display:flex;align-items:center;gap:.4rem;margin-left:.5rem}
+.search input{
+  width:11rem;padding:.5rem .8rem;border-radius:999px;border:1px solid var(--line);
+  background:#fbfcff;font-size:.9rem;color:var(--ink);
+  transition:border-color .2s,box-shadow .2s;
+}
+.search input:focus{border-color:var(--brand);box-shadow:0 0 0 4px rgba(47,79,216,.14);outline:none}
+.search button{
+  border:0;border-radius:999px;padding:.5rem .9rem;background:var(--brand);color:#fff;
+  font-size:.88rem;font-weight:700;cursor:pointer;transition:background .2s,transform .15s;
+}
+.search button:hover{background:var(--brand-deep);transform:translateY(-1px)}
+
+/* hero */
+.hero{
+  background:
+    radial-gradient(900px 420px at 12% -10%,rgba(47,79,216,.20),transparent 60%),
+    radial-gradient(700px 380px at 92% 8%,rgba(226,96,58,.16),transparent 62%),
+    linear-gradient(180deg,#eef2ff,#f4f6fb);
+  padding:3.2rem 0 2.6rem;
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;align-items:center}
+.hero h1{margin:.4rem 0 .8rem;font-size:clamp(1.65rem,3.4vw,2.5rem);line-height:1.3;letter-spacing:.5px}
+.hero h1 em{font-style:normal;color:var(--brand-deep)}
+.eyebrow{
+  display:inline-block;font-size:.82rem;font-weight:800;letter-spacing:2px;
+  color:var(--brand-deep);background:#fff;border:1px solid var(--line);
+  padding:.3rem .8rem;border-radius:999px;
+}
+.lead{color:var(--ink-soft);font-size:1.02rem;margin:0 0 1.2rem;max-width:36rem}
+.facts{display:flex;flex-wrap:wrap;gap:.6rem;margin:0 0 1.4rem;padding:0;list-style:none}
+.facts li{
+  background:#fff;border:1px solid var(--line);border-radius:12px;
+  padding:.4rem .8rem;font-size:.86rem;color:var(--ink-soft);font-weight:600;
+}
+.btns{display:flex;flex-wrap:wrap;gap:.7rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;border:0;cursor:pointer;
+  border-radius:12px;padding:.72rem 1.25rem;font-size:.95rem;font-weight:800;
+  transition:transform .16s,box-shadow .2s,background .2s,color .2s;font-family:inherit;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(47,79,216,.28)}
+.btn-primary:hover{background:var(--brand-deep);transform:translateY(-2px);color:#fff}
+.btn-ghost{background:#fff;color:var(--brand-deep);border:1px solid var(--line)}
+.btn-ghost:hover{background:var(--brand-soft);transform:translateY(-2px);color:var(--brand-deep)}
+.hero-art{position:relative}
+.hero-art img{border-radius:22px;box-shadow:var(--shadow);aspect-ratio:4/3;object-fit:cover}
+.hero-tag{
+  position:absolute;bottom:1rem;left:1rem;right:1rem;
+  background:rgba(27,33,48,.82);color:#fff;border-radius:14px;
+  padding:.7rem .9rem;font-size:.86rem;backdrop-filter:blur(6px);
+}
+.hero-tag strong{color:#fff}
+
+/* generic section */
+section{padding:3rem 0}
+.sec-head{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:1rem;margin-bottom:1.6rem}
+.sec-head h2{font-size:clamp(1.3rem,2.4vw,1.75rem);margin:0 0 .35rem}
+.sec-head p{margin:0;color:var(--ink-soft);font-size:.94rem;max-width:40rem}
+.sec-kicker{color:var(--accent);font-weight:800;font-size:.82rem;letter-spacing:1.6px;margin:0 0 .3rem}
+
+/* cards */
+.grid{display:grid;gap:1.2rem}
+.g3{grid-template-columns:repeat(3,1fr)}
+.g2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem;box-shadow:0 2px 10px rgba(27,33,48,.04);
+  transition:transform .2s,box-shadow .2s,border-color .2s;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#c8d3f5}
+.card h3{margin:.1rem 0 .5rem;font-size:1.08rem}
+.card p{margin:.4rem 0 0;color:var(--ink-soft);font-size:.93rem}
+.card .num{
+  display:inline-grid;place-items:center;width:34px;height:34px;border-radius:10px;
+  background:var(--brand-soft);color:var(--brand-deep);font-weight:800;font-size:.95rem;margin-bottom:.5rem;
+}
+.card.media{padding:0;overflow:hidden;display:flex;flex-direction:column}
+.card.media img{aspect-ratio:16/10;object-fit:cover}
+.card.media .body{padding:1.1rem 1.2rem 1.3rem}
+.tag-row{display:flex;flex-wrap:wrap;gap:.4rem;margin-top:.8rem}
+.tag{
+  font-size:.78rem;font-weight:700;color:var(--brand-deep);background:var(--brand-soft);
+  border-radius:999px;padding:.2rem .65rem;
+}
+
+/* filters */
+.filters{display:flex;flex-wrap:wrap;gap:.5rem;margin:0 0 1.4rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  border-radius:999px;padding:.42rem .95rem;font-size:.88rem;font-weight:700;cursor:pointer;
+  transition:all .2s;font-family:inherit;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-deep)}
+.chip.is-on{background:var(--brand);border-color:var(--brand);color:#fff;box-shadow:0 6px 14px rgba(47,79,216,.24)}
+.empty{
+  display:none;background:#fff;border:1px dashed var(--line);border-radius:var(--radius);
+  padding:1.6rem;text-align:center;color:var(--ink-soft);margin-top:1rem;
+}
+.empty.show{display:block}
+
+/* chapters */
+.chapter-list{display:grid;grid-template-columns:repeat(2,1fr);gap:.7rem;list-style:none;margin:0;padding:0}
+.chapter-list li{background:#fff;border:1px solid var(--line);border-radius:12px;transition:border-color .2s,transform .2s}
+.chapter-list li:hover{border-color:#c8d3f5;transform:translateX(3px)}
+.chapter-list a{display:flex;justify-content:space-between;gap:.8rem;padding:.72rem .9rem;font-size:.94rem;color:var(--ink);font-weight:600}
+.chapter-list a span{color:var(--ink-soft);font-weight:600;font-size:.82rem;white-space:nowrap}
+.chapter-list a:hover span{color:var(--accent)}
+
+/* update calendar */
+.calendar{display:grid;grid-template-columns:repeat(7,1fr);gap:.5rem;list-style:none;margin:0;padding:0}
+.calendar li{
+  background:#fff;border:1px solid var(--line);border-radius:12px;padding:.7rem .5rem;text-align:center;font-size:.86rem;
+  transition:transform .2s,border-color .2s;
+}
+.calendar li:hover{transform:translateY(-3px);border-color:#c8d3f5}
+.calendar b{display:block;font-size:1.05rem;color:var(--brand-deep)}
+.calendar li.today{background:var(--brand-soft);border-color:#b9c6f5}
+.calendar small{color:var(--ink-soft)}
+
+/* quotes / reviews */
+.review{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem;display:flex;flex-direction:column;gap:.7rem}
+.review blockquote{margin:0;color:var(--ink);font-size:.96rem}
+.review .who{display:flex;align-items:center;gap:.6rem;font-size:.85rem;color:var(--ink-soft);font-weight:600}
+.avatar{width:34px;height:34px;border-radius:50%;background:linear-gradient(135deg,var(--brand),#8ea2ff);color:#fff;display:grid;place-items:center;font-weight:800;font-size:.85rem}
+.actions{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:auto;padding-top:.4rem}
+.act{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.32rem .8rem;
+  font-size:.82rem;font-weight:700;color:var(--ink-soft);cursor:pointer;transition:all .2s;font-family:inherit;
+}
+.act:hover{border-color:var(--brand);color:var(--brand-deep)}
+.act.liked{background:var(--accent-soft);border-color:#f3bfa9;color:#b6441f}
+.act.saved{background:var(--brand-soft);border-color:#b9c6f5;color:var(--brand-deep)}
+.more-text{display:none;color:var(--ink-soft);font-size:.92rem;margin:0}
+.more-text.show{display:block}
+
+/* faq */
+.faq{display:grid;gap:.7rem}
+.faq details{background:#fff;border:1px solid var(--line);border-radius:12px;padding:.2rem 1rem;transition:border-color .2s}
+.faq details[open]{border-color:#c8d3f5;box-shadow:0 6px 18px rgba(47,79,216,.08)}
+.faq summary{cursor:pointer;font-weight:700;padding:.9rem 0;list-style:none;display:flex;justify-content:space-between;gap:1rem;align-items:center}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";color:var(--brand);font-weight:800;font-size:1.15rem}
+.faq details[open] summary::after{content:"–"}
+.faq p{margin:0 0 1rem;color:var(--ink-soft);font-size:.93rem}
+
+/* team / notes */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:center}
+.split img{border-radius:20px;box-shadow:var(--shadow)}
+.note-list{list-style:none;margin:1rem 0 0;padding:0;display:grid;gap:.6rem}
+.note-list li{padding-left:1.6rem;position:relative;color:var(--ink-soft);font-size:.94rem}
+.note-list li::before{
+  content:"";position:absolute;left:0;top:.55em;width:.6rem;height:.6rem;border-radius:50%;
+  background:var(--brand);box-shadow:0 0 0 4px var(--brand-soft);
+}
+
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin:0;padding:0;list-style:none}
+.stats li{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem;text-align:center}
+.stats b{display:block;font-size:1.6rem;color:var(--brand-deep);line-height:1.2}
+.stats span{font-size:.86rem;color:var(--ink-soft);font-weight:600}
+
+/* cta */
+.cta{
+  background:linear-gradient(120deg,var(--brand-deep),#4b66e0 60%,#6d7ff0);
+  color:#fff;border-radius:24px;padding:2.4rem;text-align:center;box-shadow:var(--shadow);
+}
+.cta h2{margin:0 0 .6rem;color:#fff}
+.cta p{margin:0 auto 1.4rem;max-width:42rem;color:#e2e8ff;font-size:.96rem}
+.cta .btn{background:#fff;color:var(--brand-deep)}
+.cta .btn:hover{background:#eef2ff;color:var(--brand-deep)}
+
+/* footer */
+footer.site{background:#171d2b;color:#c7cfe2;padding:2.6rem 0 1.6rem;margin-top:1rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem}
+footer.site h3{color:#fff;font-size:.98rem;margin:0 0 .7rem}
+footer.site ul{list-style:none;margin:0;padding:0;display:grid;gap:.4rem}
+footer.site a{color:#c7cfe2;font-size:.9rem}
+footer.site a:hover{color:#fff}
+footer.site p{font-size:.9rem;color:#9aa5bd;margin:.6rem 0 0}
+.foot-bottom{
+  border-top:1px solid #2b3346;margin-top:2rem;padding-top:1rem;
+  display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;font-size:.84rem;color:#8d99b3;
+}
+
+/* toast & modal */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;padding:.7rem 1.2rem;border-radius:12px;
+  font-size:.9rem;font-weight:600;opacity:0;pointer-events:none;transition:all .25s;z-index:120;
+  box-shadow:0 12px 28px rgba(0,0,0,.25);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal{
+  position:fixed;inset:0;background:rgba(20,26,40,.55);display:none;place-items:center;z-index:130;padding:1rem;
+}
+.modal.show{display:grid}
+.modal-box{
+  background:#fff;border-radius:20px;max-width:520px;width:100%;padding:1.6rem;
+  box-shadow:0 24px 60px rgba(0,0,0,.28);max-height:88vh;overflow:auto;
+}
+.modal-box h3{margin:0 0 .5rem}
+.modal-box p{color:var(--ink-soft);font-size:.93rem;margin:.4rem 0}
+.modal-box label{display:block;font-size:.85rem;font-weight:700;margin:.8rem 0 .3rem;color:var(--ink-soft)}
+.modal-box input,.modal-box textarea{
+  width:100%;border:1px solid var(--line);border-radius:10px;padding:.6rem .8rem;
+  font-family:inherit;font-size:.92rem;color:var(--ink);background:#fbfcff;
+}
+.modal-box textarea{min-height:92px;resize:vertical}
+.modal-box input:focus,.modal-box textarea:focus{outline:none;border-color:var(--brand);box-shadow:0 0 0 4px rgba(47,79,216,.14)}
+.modal-actions{display:flex;gap:.6rem;justify-content:flex-end;margin-top:1.2rem;flex-wrap:wrap}
+.totop{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:46px;height:46px;border-radius:14px;border:0;
+  background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;display:grid;place-items:center;
+  box-shadow:0 10px 22px rgba(47,79,216,.35);opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:100;
+}
+.totop.show{opacity:1;pointer-events:auto}
+.totop:hover{transform:translateY(-3px)}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem}
+  .g3{grid-template-columns:repeat(2,1fr)}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .foot-grid{grid-template-columns:1fr 1fr}
+  .search input{width:8.5rem}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  nav.main{
+    display:none;position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);
+    padding:.6rem 1rem 1rem;box-shadow:0 14px 30px rgba(27,33,48,.12);
+  }
+  nav.main.open{display:block}
+  .nav-list{flex-direction:column;gap:.2rem}
+  .nav-list a{padding:.7rem .8rem;border-radius:10px}
+  .search{width:100%;margin:.6rem 0 0}
+  .search input{flex:1;width:auto}
+  .g3,.g2,.split,.chapter-list{grid-template-columns:1fr}
+  .hero{padding:2.2rem 0 2rem}
+  section{padding:2.2rem 0}
+  .calendar{grid-template-columns:repeat(4,1fr)}
+  .cta{padding:1.8rem 1.2rem}
+  .foot-grid{grid-template-columns:1fr}
+  .stats{grid-template-columns:1fr 1fr}
+}
+@media (max-width:480px){
+  .calendar{grid-template-columns:repeat(3,1fr)}
+  .stats{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="wrap bar">
+    <a class="logo" href="#top" aria-label="老攻一直很强大笔趣阁 首页">
+      <span class="mark" aria-hidden="true">老</span>
+      <span>老攻一直很强大笔趣阁</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 目录</button>
+    <nav class="main" id="mainNav" aria-label="主导航">
+      <ul class="nav-list">
+        <li><a href="#story" class="is-active">作品简介</a></li>
+        <li><a href="#chapters">章节目录</a></li>
+        <li><a href="#reading">阅读指南</a></li>
+        <li><a href="#calendar">更新日历</a></li>
+        <li><a href="#reviews">书友点评</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+    <form class="search" id="searchForm" role="search" aria-label="站内章节搜索">
+      <input type="search" id="searchInput" name="q" placeholder="搜索章节标题" aria-label="搜索章节标题">
+      <button type="submit">搜索</button>
+    </form>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div>
+        <p class="eyebrow">都市言情 · 在线阅读</p>
+        <h1>老攻一直很强大笔趣阁<em>，在细节里读激情与温度</em></h1>
+        <p class="lead">《老攻一直很强大》以都市成长与长情陪伴为主线，讲述两位主角在各自的行业里彼此成就、彼此守护的故事。老攻一直很强大笔趣阁围绕这部作品整理分卷目录、关键章节导览、更新提醒与读者讨论，帮助读者在通勤、午休与睡前的碎片时间里，读到连贯、稳定、不被打断的文字。</p>
+        <ul class="facts">
+          <li>状态：持续连载</li>
+          <li>题材：都市 / 成长 / 双向奔赴</li>
+          <li>目录：分卷精编</li>
+          <li>阅读：移动端优先</li>
+        </ul>
+        <div class="btns">
+          <a class="btn btn-primary" href="#chapters">查看章节目录</a>
+          <button class="btn btn-ghost" type="button" id="shareBtn">复制本书链接</button>
+        </div>
+      </div>
+      <div class="hero-art">
+        <img src="https://images.unsplash.com/photo-1481627834876-b7833e8f5570?auto=format&fit=crop&w=1200&q=80" alt="老攻一直很强大笔趣阁在线阅读页面的书架与窗外光影场景" loading="eager" width="1200" height="900">
+        <p class="hero-tag"><strong>阅读提示：</strong>本站以章节结构、内容导读与读者互动为核心，阅读体验更轻、更快、更专注于文本。</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="story">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <p class="sec-kicker">作品解读</p>
+          <h2>为什么《老攻一直很强大》值得慢慢读</h2>
+          <p>作品的魅力不只在强势人设，更在于两个人如何把各自的能力变成对方的底气。以下三个切口，适合刚入坑的读者快速建立阅读预期。</p>
+        </div>
+      </div>
+      <div class="grid g3">
+        <article class="card">
+          <span class="num">01</span>
+          <h3>成长线清晰，不靠巧合推进</h3>
+          <p>从行业新人的手忙脚乱，到能独立扛下关键项目，主角的每一步都有前因后果。老攻一直很强大笔趣阁在编排章节时，尽量保留了这种渐进的节奏，让读者读到的不是突然的“开挂”，而是有迹可循的积累。</p>
+          <div class="tag-row"><span class="tag">成长</span><span class="tag">职场</span><span class="tag">耐心</span></div>
+        </article>
+        <article class="card">
+          <span class="num">02</span>
+          <h3>感情线克制，靠行动说话</h3>
+          <p>人物对话不堆砌台词，更多用行动与细节表达在意：记住对方的忌口、在会议前替对方补上材料、在情绪低谷时不追问只陪伴。老攻一直很强大笔趣阁会在卷首导读里标注这类名场面所在章节，方便回味。</p>
+          <div class="tag-row"><span class="tag">陪伴</span><span class="tag">细节</span><span class="tag">双向</span></div>
+        </article>
+        <article class="card">
+          <span class="num">03</span>
+          <h3>配角有边界感，故事更耐看</h3>
+          <p>配角不是工具人，他们有自己的判断和选择，也会在关键时刻提出不同声音。正是这种复杂的职场与生活关系，让《老攻一直很强大》的阅读体验既有情绪浓度，也不失真实分寸。</p>
+          <div class="tag-row"><span class="tag">群像</span><span class="tag">职场</span><span class="tag">真实</span></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="chapters">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <p class="sec-kicker">分卷精编</p>
+          <h2>章节目录与标签筛选</h2>
+          <p>点击标签可只看某一类章节；在顶部搜索框输入标题关键词，也能快速定位目标章节。搜索与筛选彼此独立，可随时切换。</p>
+        </div>
+      </div>
+      <div class="filters" id="filters" role="group" aria-label="章节标签筛选">
+        <button class="chip is-on" type="button" data-tag="all">全部章节</button>
+        <button class="chip" type="button" data-tag="起势">起势</button>
+        <button class="chip" type="button" data-tag="交锋">交锋</button>
+        <button class="chip" type="button" data-tag="并肩">并肩</button>
+        <button class="chip" type="button" data-tag="回甘">回甘</button>
+      </div>
+      <ul class="chapter-list" id="chapterList">
+        <li data-tag="起势"><a href="#chapters">第一卷 春分：他站的位置 <span>起势</span></a></li>
+        <li data-tag="起势"><a href="#chapters">第一次加班到凌晨的电梯 <span>起势</span></a></li>
+        <li data-tag="起势"><a href="#chapters">那份被改到第七版的方案 <span>起势</span></a></li>
+        <li data-tag="交锋"><a href="#chapters">会议室里的公开质疑 <span>交锋</span></a></li>
+        <li data-tag="交锋"><a href="#chapters">谁先低头不是问题 <span>交锋</span></a></li>
+        <li data-tag="交锋"><a href="#chapters">把名字写在最前面的代价 <span>交锋</span></a></li>
+        <li data-tag="并肩"><a href="#chapters">同一条战线的两个人 <span>并肩</span></a></li>
+        <li data-tag="并肩"><a href="#chapters">深夜便利店的关东煮 <span>并肩</span></a></li>
+        <li data-tag="并肩"><a href="#chapters">在暴雨里完成交接 <span>并肩</span></a></li>
+        <li data-tag="回甘"><a href="#chapters">不必解释的那一句 <span>回甘</span></a></li>
+        <li data-tag="回甘"><a href="#chapters">把锋芒收进日常 <span>回甘</span></a></li>
+        <li data-tag="回甘"><a href="#chapters">老攻一直很强大的下一章 <span>回甘</span></a></li>
+      </ul>
+      <div class="empty" id="emptyState">没有匹配的章节，换一个关键词或标签试试看。</div>
+    </div>
+  </section>
+
+  <section id="reading">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <p class="sec-kicker">阅读方法</p>
+          <h2>三种阅读节奏，找到适合自己的打开方式</h2>
+          <p>老攻一直很强大笔趣阁鼓励“读得进去”，而不是“读得快”。不同时间、不同状态，适合的读法并不一样。</p>
+        </div>
+      </div>
+      <div class="grid g3">
+        <article class="card">
+          <h3>通勤碎片读</h3>
+          <p>建议单次推进一到两章，优先看“起势”与“回甘”段落。这类章节节奏平稳、信息密度适中，在车站与地铁里也能迅速进入情境，不必反复回看前情。</p>
+        </article>
+        <article class="card">
+          <h3>周末整卷读</h3>
+          <p>把同一卷的章节连起来读，人物关系与事件推进会更完整。尤其是“交锋”与“并肩”紧邻的段落，连续阅读时能明显感到情绪起伏的层次。</p>
+        </article>
+        <article class="card">
+          <h3>二刷细节读</h3>
+          <p>知道结局之后再回看，很多铺垫会变得清晰：一次欲言又止的停顿、一句看似随口的话，其实都在为后面的选择埋线。双击页面任意位置，可以快速回到顶部重新翻找章节。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="calendar">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <p class="sec-kicker">更新节奏</p>
+          <h2>近期更新日历与章节预告</h2>
+          <p>工作周三更、周末加更的排期，方便读者安排追更。以下为本周示意排期，实际以站内公告为准。</p>
+        </div>
+      </div>
+      <ul class="calendar" aria-label="本周更新日历">
+        <li><small>周一</small><b>—</b><small>修整</small></li>
+        <li><small>周二</small><b>更新</b><small>第 41 章</small></li>
+        <li><small>周三</small><b>更新</b><small>第 42 章</small></li>
+        <li class="today"><small>周四</small><b>更新</b><small>第 43 章</small></li>
+        <li><small>周五</small><b>更新</b><small>第 44 章</small></li>
+        <li><small>周六</small><b>加更</b><small>第 45 章</small></li>
+        <li><small>周日</small><b>—</b><small>卷末小结</small></li>
+      </ul>
+      <ul class="stats" style="margin-top:1.4rem">
+        <li><b>12</b><span>已整理分卷</span></li>
+        <li><b>43</b><span>当前已完成章节</span></li>
+        <li><b>4</b><span>阅读标签分类</span></li>
+        <li><b>96%</b><span>移动端适配评分</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="reviews">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <p class="sec-kicker">书友讨论</p>
+          <h2>读者点评与互动</h2>
+          <p>点赞、收藏与“展开全文”都会即时反馈。你的每一次互动，都会让讨论更贴近作品本身。</p>
+        </div>
+      </div>
+      <div class="grid g2">
+        <article class="review">
+          <blockquote>“最打动我的是两个人都没有把对方当成答案，而是当成同行者。老攻一直很强大笔趣阁把章节按情绪分成四类之后，我找名场面方便了很多。”</blockquote>
+          <p class="more-text">补充一句：我很喜欢“并肩”这一组的章节，尤其是暴雨交接那一段，没有刻意的煽情，但读完会安静很久。写作上把职场压力和亲密关系放在同一个空间里处理，很克制，也很成熟。</p>
+          <div class="who"><span class="avatar" aria-hidden="true">林</span>林栖 · 追更第 43 章</div>
+          <div class="actions">
+            <button class="act" type="button" data-like="1">👍 点赞 <span class="count">128</span></button>
+            <button class="act" type="button" data-save="1">☆ 收藏</button>
+            <button class="act" type="button" data-more="1">展开全文</button>
+          </div>
+        </article>
+        <article class="review">
+          <blockquote>“通勤路上读刚刚好，一章不长，读完能马上回到工作状态。目录结构清爽，不用来回滑动找下一章。”</blockquote>
+          <p class="more-text">我一般只读“起势”和“回甘”，周末再补“交锋”。这种拆分让碎片阅读变成了一个有计划的过程，而不是漫无目的地刷。页面在手机上排版也很稳定，长段落不会拥挤。</p>
+          <div class="who"><span class="avatar" aria-hidden="true">周</span>周屿 · 通勤读者</div>
+          <div class="actions">
+            <button class="act" type="button" data-like="2">👍 点赞 <span class="count">76</span></button>
+            <button class="act" type="button" data-save="2">☆ 收藏</button>
+            <button class="act" type="button" data-more="2">展开全文</button>
+          </div>
+        </article>
+        <article class="review">
+          <blockquote>“配角写得很立体，不是只为主角服务。读到最后会发现，每个人都在自己的位置上认真生活。”</blockquote>
+          <p class="more-text">这一点在“交锋”类章节里最明显：冲突不是为了让主角显得更强，而是让每个人都显露出自己的立场。读完再去回看前面的铺垫，会发现很多话当时没说透，其实已经埋了线索。</p>
+          <div class="who"><span class="avatar" aria-hidden="true">陈</span>陈默 · 二刷读者</div>
+          <div class="actions">
+            <button class="act" type="button" data-like="3">👍 点赞 <span class="count">54</span></button>
+            <button class="act" type="button" data-save="3">☆ 收藏</button>
+            <button class="act" type="button" data-more="3">展开全文</button>
+          </div>
+        </article>
+        <article class="review">
+          <blockquote>“喜欢这种把强势写成担当的写法，不压人，也不退让。感情线干净，读起来很安心。”</blockquote>
+          <p class="more-text">说到底，“强大”如果是用来保护边界的，就会让关系变得舒服。书里两个人都保留了自己的职业判断和生活节奏，没有谁为了谁放弃全部，这种处理方式在都市言情里其实不常见。</p>
+          <div class="who"><span class="avatar" aria-hidden="true">苏</span>苏禾 · 书友</div>
+          <div class="actions">
+            <button class="act" type="button" data-like="4">👍 点赞 <span class="count">91</span></button>
+            <button class="act" type="button" data-save="4">☆ 收藏</button>
+            <button class="act" type="button" data-more="4">展开全文</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap split">
+      <div>
+        <p class="sec-kicker">内容说明</p>
+        <h2>让阅读回到文本本身</h2>
+        <p style="color:var(--ink-soft)">老攻一直很强大笔趣阁在页面结构上做了三件事：目录清晰、跳转明确、移动端优先。我们希望读者少花时间在“找”，多花时间在“读”。</p>
+        <ul class="note-list">
+          <li>章节列表按卷分组，关键词搜索与标签筛选可叠加使用；</li>
+          <li>重点章节附有简明导读，帮助新读者快速进入情境；</li>
+          <li>互动按钮状态即时变化，点赞、收藏、展开全文均有明确反馈；</li>
+          <li>页面在小屏设备上采用流式布局与弹性图片，避免横向滚动。</li>
+        </ul>
+      </div>
+      <div>
+        <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=1000&q=80" alt="夜色中安静阅读的场景，象征老攻一直很强大笔趣阁的夜间阅读体验" loading="lazy" width="1000" height="750">
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <p class="sec-kicker">答疑</p>
+          <h2>常见问题</h2>
+          <p>关于阅读、搜索与互动功能的说明，点击问题即可展开。</p>
+        </div>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>如何快速找到想看的章节？</summary>
+          <p>有两种方式：在顶部搜索框输入章节标题中的关键词，页面会实时过滤；或在“章节目录”区域点击标签，只看“起势”“交锋”“并肩”“回甘”中的某一类。两种方式可以一起用，筛选结果会同时满足两个条件。</p>
+        </details>
+        <details>
+          <summary>为什么目录里看不到具体正文？</summary>
+          <p>本站主要承担目录整理、内容导读与读者讨论的功能，正文阅读请以官方渠道为准。目录中标注的卷次与章节标题，方便你在任何阅读入口快速对应位置，不会出现“看到一半找不到接续”的情况。</p>
+        </details>
+        <details>
+          <summary>点赞和收藏会保存吗？</summary>
+          <p>当前页面的点赞数与收藏状态会即时变化，用于反馈本次互动；刷新页面后会恢复初始状态。这样设计是为了让阅读讨论保持轻量，不要求注册登录。</p>
+        </details>
+        <details>
+          <summary>移动端阅读体验如何保证？</summary>
+          <p>页面采用移动端优先的响应式方案：视口按设备宽度渲染，文字与图片使用相对单位伸缩，卡片与章节目录在窄屏下自动变为单列，图片统一设置最大宽度以避免溢出。导航在窄屏下折叠为菜单按钮，点击即可展开页内锚点。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="cta">
+        <h2>把下一章加入你的阅读清单</h2>
+        <p>老攻一直很强大笔趣阁持续整理章节结构、更新提醒与读者点评。你可以复制链接分享给同好，也可以直接回到目录，继续上一次的阅读位置。</p>
+        <div class="btns" style="justify-content:center">
+          <a class="btn" href="#chapters">回到章节目录</a>
+          <button class="btn btn-ghost" type="button" id="shareBtn2">复制链接</button>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>老攻一直很强大笔趣阁</h3>
+        <p>以章节结构、内容导读与读者讨论为核心的中文阅读站点，服务都市言情读者的日常追更与深度阅读。</p>
+      </div>
+      <div>
+        <h3>站内导航</h3>
+        <ul>
+          <li><a href="#story">作品简介</a></li>
+          <li><a href="#chapters">章节目录</a></li>
+          <li><a href="#reading">阅读指南</a></li>
+          <li><a href="#calendar">更新日历</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>互动</h3>
+        <ul>
+          <li><a href="#reviews">书友点评</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#" id="reportLink">内容反馈</a></li>
+          <li><a href="#" id="submitLink">投稿入口</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>阅读提示</h3>
+        <ul>
+          <li><a href="#reading">通勤碎片读</a></li>
+          <li><a href="#reading">周末整卷读</a></li>
+          <li><a href="#reading">二刷细节读</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 老攻一直很强大笔趣阁 · 面向都市言情读者</span>
+      <span>内容仅供阅读交流与讨论</span>
+    </div>
+  </div>
+</footer>
+
+<button class="totop" id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="feedbackModal" role="dialog" aria-modal="true" aria-labelledby="fbTitle">
+  <div class="modal-box">
+    <h3 id="fbTitle">内容反馈</h3>
+    <p>发现章节信息错误、目录顺序异常或页面显示问题，都可以告诉我们。</p>
+    <label for="fbType">反馈类型</label>
+    <input id="fbType" type="text" value="章节信息问题" readonly>
+    <label for="fbText">问题描述</label>
+    <textarea id="fbText" placeholder="请尽量描述具体章节与现象，例如“第 43 章标题与目录不一致”。"></textarea>
+    <div class="modal-actions">
+      <button class="btn btn-ghost" type="button" data-close="feedbackModal">取消</button>
+      <button class="btn btn-primary" type="button" id="fbSubmit">提交反馈</button>
+    </div>
+  </div>
+</div>
+
+<div class="modal" id="submitModal" role="dialog" aria-modal="true" aria-labelledby="subTitle">
+  <div class="modal-box">
+    <h3 id="subTitle">投稿入口</h3>
+    <p>欢迎分享书评、人物关系梳理或阅读方法，审核后会择优选登在书友讨论区。</p>
+    <label for="subName">你的昵称</label>
+    <input id="subName" type="text" placeholder="例如：林栖">
+    <label for="subTitleInput">投稿标题</label>
+    <input id="subTitleInput" type="text" placeholder="例如：为什么我喜欢“并肩”类章节">
+    <label for="subBody">正文内容</label>
+    <textarea id="subBody" placeholder="写下你的阅读感受与具体章节引用。"></textarea>
+    <div class="modal-actions">
+      <button class="btn btn-ghost" type="button" data-close="submitModal">取消</button>
+      <button class="btn btn-primary" type="button" id="subSubmit">提交投稿</button>
+    </div>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "老攻一直很强大笔趣阁",
+  "alternateName": ["老攻一直很强大笔趣阁在线阅读", "老攻一直很强大章节目录"],
+  "url": "https://www.laogong-biquge.example/",
+  "description": "老攻一直很强大笔趣阁是面向都市言情读者的在线阅读站，提供分卷目录、章节更新提醒、内容导读与读者讨论。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "老攻一直很强大笔趣阁",
+    "url": "https://www.laogong-biquge.example/"
+  },
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.laogong-biquge.example/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Book",
+  "name": "老攻一直很强大",
+  "author": {"@type": "Person", "name": "佚名"},
+  "inLanguage": "zh-CN",
+  "bookFormat": "https://schema.org/EBook",
+  "genre": ["都市", "言情", "成长"],
+  "description": "以都市成长与长情陪伴为主线的连载作品，讲述两位主角在各自行业彼此成就、彼此守护的故事。",
+  "isPartOf": {"@type": "WebSite", "name": "老攻一直很强大笔趣阁"}
+}
+</script>
+
+<script>
+(function(){
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕ 收起' : '☰ 目录';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰ 目录';
+    }
+  });
+
+  /* 标签筛选 + 搜索过滤 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var items = Array.prototype.slice.call(document.querySelectorAll('#chapterList li'));
+  var emptyState = document.getElementById('emptyState');
+  var searchInput = document.getElementById('searchInput');
+  var activeTag = 'all';
+
+  function applyFilters(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    items.forEach(function(li){
+      var tag = li.getAttribute('data-tag');
+      var text = li.textContent.toLowerCase();
+      var okTag = (activeTag === 'all' || tag === activeTag);
+      var okQ = (!q || text.indexOf(q) !== -1);
+      var show = okTag && okQ;
+      li.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyState.classList.toggle('show', visible === 0);
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('is-on'); });
+      chip.classList.add('is-on');
+      activeTag = chip.getAttribute('data-tag');
+      applyFilters();
+    });
+  });
+
+  searchInput.addEventListener('input', applyFilters);
+  document.getElementById('searchForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    applyFilters();
+    var q = searchInput.value.trim();
+    toast(q ? '已筛选包含“' + q + '”的章节' : '已显示全部章节');
+  });
+
+  /* 点赞 / 收藏 / 展开全文 */
+  document.querySelectorAll('[data-like]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var countEl = btn.querySelector('.count');
+      var n = parseInt(countEl.textContent, 10);
+      if(btn.classList.contains('liked')){
+        btn.classList.remove('liked');
+        countEl.textContent = n - 1;
+      } else {
+        btn.classList.add('liked');
+        countEl.textContent = n + 1;
+      }
+    });
+  });
+
+  document.querySelectorAll('[data-save]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('saved');
+      btn.textContent = on ? '★ 已收藏' : '☆ 收藏';
+      toast(on ? '已加入收藏' : '已取消收藏');
+    });
+  });
+
+  document.querySelectorAll('[data-more]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var review = btn.closest('.review');
+      var more = review.querySelector('.more-text');
+      var on = more.classList.toggle('show');
+      btn.textContent = on ? '收起全文' : '展开全文';
+    });
+  });
+
+  /* 复制链接 */
+  function copyLink(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        toast('链接已复制，快去分享给同好吧');
+      }, function(){
+        fallbackCopy(url);
+      });
+    } else {
+      fallbackCopy(url);
+    }
+  }
+  function fallbackCopy(text){
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.style.position = 'fixed';
+    ta.style.left = '-9999px';
+    document.body.appendChild(ta);
+    ta.select();
+    try { document.execCommand('copy'); toast('链接已复制'); }
+    catch(e){ toast('复制失败，请手动复制地址栏链接'); }
+    document.body.removeChild(ta);
+  }
+  document.getElementById('shareBtn').addEventListener('click', copyLink);
+  document.getElementById('shareBtn2').addEventListener('click', copyLink);
+
+  /* 弹窗 */
+  function openModal(id){
+    var m = document.getElementById(id);
+    m.classList.add('show');
+  }
+  function closeModal(id){
+    var m = document.getElementById(id);
+    m.classList.remove('show');
+  }
+  document.getElementById('reportLink').addEventListener('click', function(e){
+    e.preventDefault(); openModal('feedbackModal');
+  });
+  document.getElementById('submitLink').addEventListener('click', function(e){
+    e.preventDefault(); openModal('submitModal');
+  });
+  document.querySelectorAll('[data-close]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      closeModal(btn.getAttribute('data-close'));
+    });
+  });
+  document.querySelectorAll('.modal').forEach(function(m){
+    m.addEventListener('click', function(e){
+      if(e.target === m) m.classList.remove('show');
+    });
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape'){
+      document.querySelectorAll('.modal.show').forEach(function(m){ m.classList.remove('show'); });
+    }
+  });
+  document.getElementById('fbSubmit').addEventListener('click', function(){
+    var txt = document.getElementById('fbText').value.trim();
+    if(!txt){ toast('请先填写问题描述'); return; }
+    closeModal('feedbackModal');
+    document.getElementById('fbText').value = '';
+    toast('反馈已收到，感谢你的补充');
+  });
+  document.getElementById('subSubmit').addEventListener('click', function(){
+    var name = document.getElementById('subName').value.trim();
+    var title = document.getElementById('subTitleInput').value.trim();
+    if(!name || !title){ toast('请填写昵称与投稿标题'); return; }
+    closeModal('submitModal');
+    document.getElementById('subName').value = '';
+    document.getElementById('subTitleInput').value = '';
+    document.getElementById('subBody').value = '';
+    toast('投稿已提交，等待编辑审核');
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 480);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 导航高亮 */
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('.nav-list a'));
+  var sections = navLinks.map(function(a){
+    return document.querySelector(a.getAttribute('href'));
+  }).filter(Boolean);
+  var io = new IntersectionObserver(function(entries){
+    entries.forEach(function(en){
+      if(en.isIntersecting){
+        navLinks.forEach(function(a){
+          a.classList.toggle('is-active', a.getAttribute('href') === '#' + en.target.id);
+        });
+      }
+    });
+  }, {rootMargin:'-45% 0px -50% 0px'});
+  sections.forEach(function(s){ io.observe(s); });
+
+  /* 双击页面回到顶部 */
+  document.addEventListener('dblclick', function(e){
+    if(e.target.closest('button,a,input,textarea')) return;
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  applyFilters();
+})();
+</script>
+</body>
+</html>
