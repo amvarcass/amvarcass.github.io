@@ -1,0 +1,788 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>神秘影院_沉浸式午夜观影空间_神秘影院主题沙龙与片单</title>
+<meta name="description" content="神秘影院是一处以沉浸式光影与午夜场观影为核心的神秘影院空间，提供主题影厅、片单推荐、神秘影院放映日历、会员权益与观影活动资讯。">
+<meta name="keywords" content="神秘影院,沉浸式观影,午夜场电影,主题影厅,观影沙龙,神秘影院片单">
+<meta name="theme-color" content="#12172b">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "MovieTheater",
+  "name": "神秘影院",
+  "description": "神秘影院是一处以沉浸式光影与午夜场观影为核心的神秘影院空间。",
+  "url": "https://www.shenmiyingyuan.example/",
+  "telephone": "+86-010-8888 6620",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "星河路18号地下一层",
+    "addressLocality": "上海市",
+    "addressCountry": "CN"
+  },
+  "openingHours": "Mo-Su 13:00-02:00",
+  "priceRange": "¥68-¥268"
+}
+</script>
+<style>
+:root{
+  --ink:#12172b;
+  --ink-2:#1c2340;
+  --violet:#5b4bd6;
+  --violet-2:#7d6cf2;
+  --amber:#f0a93b;
+  --coral:#e8556d;
+  --paper:#f5f6fb;
+  --line:#dfe2f0;
+  --text:#242b42;
+  --muted:#5c6484;
+  --radius:14px;
+  --shadow:0 14px 34px rgba(18,23,43,.12);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--text);
+  background:var(--paper);
+  line-height:1.75;
+  font-size:clamp(.95rem,1.6vw,1.05rem);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:inherit;text-decoration:none;}
+h1,h2,h3{line-height:1.3;margin:0 0 .6em;font-weight:800;letter-spacing:.01em;}
+h2{font-size:clamp(1.4rem,3vw,2.05rem);}
+h3{font-size:clamp(1.05rem,2vw,1.25rem);}
+p{margin:0 0 1em;}
+.wrap{width:min(1180px,92vw);margin:0 auto;}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;}
+
+/* ---------- header ---------- */
+header.site{
+  position:sticky;top:0;z-index:60;
+  background:rgba(18,23,43,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid rgba(255,255,255,.08);
+}
+.nav-bar{display:flex;align-items:center;gap:1rem;min-height:64px;}
+.logo{
+  font-size:1.22rem;font-weight:900;color:#fff;letter-spacing:.08em;
+  display:flex;align-items:center;gap:.5rem;flex:0 0 auto;
+}
+.logo i{
+  width:.62rem;height:.62rem;border-radius:50%;
+  background:radial-gradient(circle at 30% 30%,#ffd98a,var(--amber));
+  box-shadow:0 0 0 4px rgba(240,169,59,.18);
+}
+nav.main{margin-left:auto;}
+nav.main ul{list-style:none;display:flex;gap:.2rem;margin:0;padding:0;}
+nav.main a{
+  display:block;padding:.55rem .78rem;border-radius:9px;color:#c8cdeb;
+  font-size:.93rem;transition:background .25s,color .25s;
+}
+nav.main a:hover,nav.main a:focus-visible{background:rgba(125,108,242,.28);color:#fff;outline:none;}
+nav.main a[aria-current="true"]{color:#fff;background:rgba(125,108,242,.38);}
+.burger{
+  display:none;margin-left:auto;background:transparent;border:1px solid rgba(255,255,255,.28);
+  color:#fff;border-radius:10px;padding:.42rem .62rem;font-size:1.05rem;cursor:pointer;
+}
+.burger:focus-visible{outline:2px solid var(--amber);outline-offset:2px;}
+
+/* ---------- hero ---------- */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:
+    radial-gradient(900px 420px at 12% 8%,rgba(125,108,242,.55),transparent 62%),
+    radial-gradient(700px 420px at 88% 92%,rgba(232,85,109,.42),transparent 60%),
+    linear-gradient(160deg,#12172b 0%,#1a2043 55%,#241a3d 100%);
+  padding:clamp(2.8rem,7vw,5.6rem) 0 clamp(2.6rem,6vw,4.6rem);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;pointer-events:none;
+  background-image:radial-gradient(rgba(255,255,255,.16) 1px,transparent 1px);
+  background-size:26px 26px;opacity:.5;
+}
+.hero-grid{
+  position:relative;z-index:2;
+  display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.4rem,4vw,3rem);align-items:center;
+}
+.eyebrow{
+  display:inline-block;font-size:.78rem;letter-spacing:.28em;text-transform:uppercase;
+  color:var(--amber);border:1px solid rgba(240,169,59,.5);border-radius:999px;
+  padding:.28rem .86rem;margin-bottom:1.1rem;
+}
+.hero h1{font-size:clamp(1.9rem,5.2vw,3.3rem);margin-bottom:.5em;}
+.hero h1 span{color:var(--amber);}
+.hero p.lead{color:#cfd4f0;font-size:clamp(1rem,2vw,1.12rem);max-width:46ch;}
+.cta-row{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.4rem;}
+.btn{
+  display:inline-flex;align-items:center;gap:.42rem;cursor:pointer;
+  padding:.72rem 1.32rem;border-radius:11px;font-weight:700;font-size:.95rem;
+  border:1px solid transparent;transition:transform .2s,box-shadow .25s,background .25s,color .25s;
+  background:linear-gradient(135deg,var(--violet-2),var(--violet));color:#fff;
+  box-shadow:0 10px 24px rgba(91,75,214,.38);
+}
+.btn:hover{transform:translateY(-2px);box-shadow:0 14px 30px rgba(91,75,214,.5);}
+.btn:focus-visible{outline:2px solid var(--amber);outline-offset:3px;}
+.btn.ghost{background:transparent;border-color:rgba(255,255,255,.4);color:#fff;box-shadow:none;}
+.btn.ghost:hover{background:rgba(255,255,255,.12);}
+.hero-stats{display:flex;gap:1.6rem;flex-wrap:wrap;margin-top:1.9rem;}
+.hero-stats div{min-width:80px;}
+.hero-stats b{display:block;font-size:1.5rem;color:#fff;}
+.hero-stats span{font-size:.82rem;color:#a7aed4;}
+.hero-card{
+  background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.16);
+  border-radius:20px;padding:1rem;backdrop-filter:blur(8px);box-shadow:var(--shadow);
+}
+.hero-card img{border-radius:14px;aspect-ratio:4/3;object-fit:cover;}
+.hero-card figcaption{font-size:.85rem;color:#c5cbeb;padding:.7rem .3rem .1rem;}
+
+/* ---------- sections ---------- */
+section{padding:clamp(2.6rem,6vw,4.4rem) 0;}
+.sec-head{max-width:60ch;margin-bottom:2rem;}
+.sec-head .tag{
+  display:inline-block;font-size:.76rem;letter-spacing:.2em;color:var(--violet);
+  font-weight:800;text-transform:uppercase;margin-bottom:.6rem;
+}
+.sec-head p{color:var(--muted);margin:0;}
+
+/* hall cards */
+.grid-halls{display:grid;gap:1.2rem;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));}
+.card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .28s ease,box-shadow .28s ease,border-color .28s;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow);border-color:#c9c6f2;}
+.card figure{margin:0;position:relative;}
+.card img{aspect-ratio:16/10;object-fit:cover;transition:transform .5s ease;}
+.card:hover img{transform:scale(1.06);}
+.card .body{padding:1.05rem 1.15rem 1.25rem;display:flex;flex-direction:column;gap:.4rem;flex:1;}
+.card h3{margin:0;}
+.card p{color:var(--muted);font-size:.92rem;margin:0;}
+.chip-row{display:flex;flex-wrap:wrap;gap:.38rem;margin-top:.6rem;}
+.chip{
+  font-size:.74rem;padding:.16rem .58rem;border-radius:999px;
+  background:rgba(91,75,214,.1);color:var(--violet);font-weight:700;
+}
+.chip.amber{background:rgba(240,169,59,.16);color:#a06c10;}
+.chip.coral{background:rgba(232,85,109,.13);color:#b93049;}
+
+/* filters */
+.filters{display:flex;flex-wrap:wrap;gap:.55rem;margin-bottom:1.5rem;}
+.filter{
+  cursor:pointer;font:inherit;font-size:.88rem;font-weight:700;
+  padding:.42rem 1rem;border-radius:999px;border:1px solid var(--line);
+  background:#fff;color:var(--muted);transition:all .22s;
+}
+.filter:hover{border-color:var(--violet);color:var(--violet);}
+.filter[aria-pressed="true"]{background:var(--ink);color:#fff;border-color:var(--ink);}
+.filter:focus-visible{outline:2px solid var(--amber);outline-offset:2px;}
+.search-box{
+  display:flex;gap:.5rem;margin-bottom:1.4rem;flex-wrap:wrap;align-items:center;
+}
+.search-box input{
+  flex:1 1 240px;padding:.62rem .9rem;border-radius:10px;border:1px solid var(--line);
+  font:inherit;font-size:.92rem;background:#fff;color:var(--text);
+}
+.search-box input:focus{outline:2px solid var(--violet-2);outline-offset:1px;border-color:var(--violet-2);}
+
+/* films */
+.films-grid{display:grid;gap:1.1rem;grid-template-columns:repeat(auto-fill,minmax(238px,1fr));}
+.film{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1rem;display:flex;flex-direction:column;gap:.5rem;transition:transform .25s,box-shadow .25s;}
+.film:hover{transform:translateY(-4px);box-shadow:var(--shadow);}
+.film h3{font-size:1.02rem;margin:0;}
+.film .meta{font-size:.8rem;color:var(--muted);}
+.film .desc{font-size:.88rem;color:var(--muted);flex:1;margin:0;}
+.film-actions{display:flex;gap:.45rem;flex-wrap:wrap;margin-top:.4rem;}
+.mini{
+  font:inherit;font-size:.8rem;font-weight:700;cursor:pointer;
+  padding:.34rem .72rem;border-radius:9px;border:1px solid var(--line);
+  background:#f9f9fd;color:var(--muted);transition:all .2s;
+}
+.mini:hover{border-color:var(--violet);color:var(--violet);}
+.mini:focus-visible{outline:2px solid var(--amber);outline-offset:2px;}
+.mini[data-active="true"]{background:rgba(232,85,109,.12);border-color:#f0b6c0;color:#b93049;}
+.mini.liked[data-active="true"]{background:rgba(91,75,214,.12);border-color:#c4bcf5;color:var(--violet);}
+.empty{color:var(--muted);font-size:.94rem;padding:1.2rem 0;}
+
+/* calendar */
+.calendar{display:grid;gap:1rem;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));}
+.slot{
+  background:linear-gradient(180deg,#fff,#f7f8fd);border:1px solid var(--line);
+  border-radius:var(--radius);padding:1.1rem 1.15rem;position:relative;overflow:hidden;
+  transition:border-color .25s,transform .25s;
+}
+.slot:hover{border-color:#c9c6f2;transform:translateY(-4px);}
+.slot::before{
+  content:"";position:absolute;left:0;top:0;bottom:0;width:5px;
+  background:linear-gradient(180deg,var(--violet-2),var(--coral));
+}
+.slot time{font-weight:800;color:var(--ink);font-size:1.02rem;display:block;}
+.slot .hall{font-size:.85rem;color:var(--violet);font-weight:700;}
+.slot p{margin:.5rem 0 0;font-size:.88rem;color:var(--muted);}
+
+/* faq */
+.faq-list{border-top:1px solid var(--line);}
+details.faq{border-bottom:1px solid var(--line);padding:.2rem 0;}
+details.faq summary{
+  cursor:pointer;list-style:none;padding:.98rem .2rem;font-weight:700;
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+details.faq summary::-webkit-details-marker{display:none;}
+details.faq summary::after{
+  content:"+";font-size:1.25rem;color:var(--violet);transition:transform .25s;flex:0 0 auto;
+}
+details.faq[open] summary::after{content:"−";transform:rotate(180deg);}
+details.faq summary:focus-visible{outline:2px solid var(--amber);outline-offset:2px;}
+details.faq p{padding:0 .2rem 1rem;color:var(--muted);font-size:.93rem;margin:0;}
+
+/* membership */
+.member-wrap{
+  background:linear-gradient(150deg,#1a2043,#2a1f3f);color:#fff;border-radius:22px;
+  padding:clamp(1.6rem,4vw,2.8rem);display:grid;gap:1.6rem;
+  grid-template-columns:1.1fr .9fr;align-items:center;position:relative;overflow:hidden;
+}
+.member-wrap::after{
+  content:"";position:absolute;width:340px;height:340px;right:-90px;bottom:-140px;
+  background:radial-gradient(circle,rgba(240,169,59,.35),transparent 65%);
+}
+.member-wrap h2{color:#fff;}
+.member-wrap p{color:#c4caea;position:relative;z-index:2;}
+.member-list{list-style:none;padding:0;margin:1rem 0 0;display:grid;gap:.55rem;position:relative;z-index:2;}
+.member-list li{display:flex;gap:.6rem;font-size:.93rem;color:#d5d9f2;}
+.member-list li::before{content:"◆";color:var(--amber);font-size:.72rem;line-height:1.9;}
+.member-card{
+  background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.18);
+  border-radius:16px;padding:1.2rem;position:relative;z-index:2;
+}
+.member-card b{font-size:1.7rem;display:block;color:#fff;}
+.member-card span{font-size:.85rem;color:#b3bade;}
+
+/* toast + top */
+.toast{
+  position:fixed;left:50%;bottom:2.2rem;transform:translate(-50%,26px);
+  background:var(--ink);color:#fff;padding:.72rem 1.3rem;border-radius:999px;
+  font-size:.88rem;box-shadow:0 12px 30px rgba(18,23,43,.4);opacity:0;pointer-events:none;
+  transition:opacity .28s,transform .28s;z-index:99;
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+#toTop{
+  position:fixed;right:1.1rem;bottom:1.3rem;z-index:80;
+  width:46px;height:46px;border-radius:50%;cursor:pointer;font-size:1.05rem;
+  border:1px solid rgba(255,255,255,.22);background:var(--violet);color:#fff;
+  box-shadow:0 10px 26px rgba(91,75,214,.45);
+  opacity:0;visibility:hidden;transform:translateY(10px);transition:all .3s;
+}
+#toTop.show{opacity:1;visibility:visible;transform:translateY(0);}
+#toTop:focus-visible{outline:2px solid var(--amber);outline-offset:2px;}
+
+footer.site{background:#12172b;color:#a9b0d0;padding:2.6rem 0 1.6rem;font-size:.9rem;}
+.foot-grid{display:grid;gap:1.6rem;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));}
+footer.site h3{color:#fff;font-size:1rem;}
+footer.site a:hover{color:var(--amber);}
+.foot-links{list-style:none;padding:0;margin:0;display:grid;gap:.4rem;}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1.1rem;font-size:.82rem;color:#7f87a8;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;}
+
+/* ---------- responsive ---------- */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;}
+  .hero-card{max-width:560px;}
+  .member-wrap{grid-template-columns:1fr;}
+}
+@media (max-width:768px){
+  header.site{position:sticky;}
+  .burger{display:inline-block;}
+  nav.main{
+    position:absolute;left:0;right:0;top:100%;
+    background:rgba(18,23,43,.98);border-bottom:1px solid rgba(255,255,255,.1);
+    max-height:0;overflow:hidden;transition:max-height .32s ease;
+  }
+  nav.main.open{max-height:420px;}
+  nav.main ul{flex-direction:column;padding:.4rem 4vw .9rem;}
+  nav.main a{padding:.72rem .6rem;}
+  .hero-stats{gap:1.1rem;}
+  .filters{gap:.4rem;}
+  .filter{font-size:.82rem;padding:.38rem .82rem;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap nav-bar">
+    <a class="logo" href="#top"><i aria-hidden="true"></i>神秘影院</a>
+    <button class="burger" id="burger" aria-expanded="false" aria-controls="mainNav" aria-label="展开导航菜单">☰</button>
+    <nav class="main" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#halls" aria-current="true">主题影厅</a></li>
+        <li><a href="#films">片单推荐</a></li>
+        <li><a href="#calendar">放映日历</a></li>
+        <li><a href="#membership">会员权益</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#contact">到店信息</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">Midnight Cinema</span>
+        <h1>神秘影院：把一晚安静的<span>光影</span>交给你</h1>
+        <p class="lead">神秘影院以四间独立主题影厅、午夜场排片与神秘影院沙龙为核心，让每一次入场都像推开一扇没人知道的暗门。这里没有嘈杂的爆米花动线，只有调过校色的银幕、低压力的座席与恰到好处的场间留白。</p>
+        <div class="cta-row">
+          <a class="btn" href="#films">查看本周片单</a>
+          <a class="btn ghost" href="#calendar">浏览放映日历</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>4</b><span>主题影厅</span></div>
+          <div><b>26</b><span>月度场次</span></div>
+          <div><b>98%</b><span>观众复购意愿</span></div>
+        </div>
+      </div>
+      <figure class="hero-card">
+        <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=1000&q=70" width="1000" height="750" alt="神秘影院暗色主题影厅内排布整齐的观影座席与暖色地灯">
+        <figcaption>神秘影院主厅「夜航」实景：暖色地灯引导动线，观众入场后自动降暗。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- HALLS -->
+  <section id="halls">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">Halls</span>
+        <h2>四间影厅，四种暗处的性格</h2>
+        <p>神秘影院不做统一规格的影厅。每间厅根据片源的画面气质单独设定亮度、色温与声道，让沉浸式观影从坐下那一刻就开始。</p>
+      </div>
+      <div class="grid-halls">
+        <article class="card">
+          <figure><img src="https://images.unsplash.com/photo-1440404653325-ab127d49abc1?auto=format&fit=crop&w=800&q=70" width="800" height="500" alt="神秘影院夜航厅银幕亮起时的深蓝光影氛围"></figure>
+          <div class="body">
+            <h3>夜航厅</h3>
+            <p>主厅，46 座，银幕色温偏冷，适合悬疑与侦探题材。观众席呈弧形排布，坐在侧区也不会丢掉画面重心。</p>
+            <div class="chip-row"><span class="chip">46 座</span><span class="chip amber">悬疑首选</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <figure><img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=800&q=70" width="800" height="500" alt="神秘影院回声厅带有木质吸音墙面的小型放映空间"></figure>
+          <div class="body">
+            <h3>回声厅</h3>
+            <p>小型厅，22 座，木质吸音墙面带来偏暖的残响，适合老片重映与对白密集的电影。</p>
+            <div class="chip-row"><span class="chip">22 座</span><span class="chip coral">老片重映</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <figure><img src="https://images.unsplash.com/photo-1595769816263-9b910be24d5f?auto=format&fit=crop&w=800&q=70" width="800" height="500" alt="神秘影院雾屿厅里观众单独坐在懒人沙发上看电影"></figure>
+          <div class="body">
+            <h3>雾屿厅</h3>
+            <p>懒人沙发配置，可自由分散就座。厅内保留微弱地灯，适合深夜独处观影与安静的情绪场。</p>
+            <div class="chip-row"><span class="chip">懒人沙发</span><span class="chip amber">深夜场</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <figure><img src="https://images.unsplash.com/photo-1518676590629-3dcbd9c5a5c9?auto=format&fit=crop&w=800&q=70" width="800" height="500" alt="神秘影院沙龙厅中央摆放的白色银幕与低矮圆桌"></figure>
+          <div class="body">
+            <h3>沙龙厅</h3>
+            <p>白天用于观影分享与放映交流，晚间转为小型首映场。可移动圆桌能随时切换成圆桌对谈形态。</p>
+            <div class="chip-row"><span class="chip">可变形</span><span class="chip coral">交流场</span></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FILMS -->
+  <section id="films">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">Playlist</span>
+        <h2>本周神秘影院片单</h2>
+        <p>按气质而不是按类型归档。你可以用标签筛选，也可以直接搜索片名、导演或关键词，结果即时呈现。</p>
+      </div>
+
+      <div class="search-box">
+        <label class="sr-only" for="filmSearch">搜索片单</label>
+        <input id="filmSearch" type="search" placeholder="搜索片名、导演或关键词，例如「雨夜」" autocomplete="off">
+        <span class="meta" id="filmCount" style="font-size:.85rem;color:var(--muted);"></span>
+      </div>
+
+      <div class="filters" role="group" aria-label="片单标签筛选">
+        <button class="filter" data-filter="all" aria-pressed="true">全部</button>
+        <button class="filter" data-filter="悬疑" aria-pressed="false">悬疑</button>
+        <button class="filter" data-filter="午夜场" aria-pressed="false">午夜场</button>
+        <button class="filter" data-filter="老片重映" aria-pressed="false">老片重映</button>
+        <button class="filter" data-filter="治愈" aria-pressed="false">治愈</button>
+        <button class="filter" data-filter="纪录" aria-pressed="false">纪录</button>
+      </div>
+
+      <div class="films-grid" id="filmGrid">
+        <article class="film" data-tags="悬疑 午夜场" data-key="雨夜列车 陆见山 夜航">
+          <h3>雨夜列车</h3>
+          <p class="meta">陆见山 导演 · 夜航厅 · 午夜场</p>
+          <p class="desc">整部影片只有两节车厢和一场停不下来的雨。神秘影院把场次排在闭厅之后，银幕亮度压到极低，适合把台词听清楚。</p>
+          <div class="film-actions">
+            <button class="mini liked" data-like="0" data-active="false">♡ 想看 <span>36</span></button>
+            <button class="mini" data-save="0" data-active="false">☆ 收藏</button>
+          </div>
+        </article>
+        <article class="film" data-tags="治愈 老片重映" data-key="夏日胶片 沈慈 回声">
+          <h3>夏日胶片</h3>
+          <p class="meta">沈慈 导演 · 回声厅 · 老片重映</p>
+          <p class="desc">修复版重回银幕，颗粒与光晕都保留着。回声厅的第一场安排在周日下午，木墙的残响让怀旧感更完整。</p>
+          <div class="film-actions">
+            <button class="mini" data-save="1" data-active="false">☆ 收藏</button>
+          </div>
+        </article>
+        <article class="film" data-tags="纪录 午夜场" data-key="深海信号 白鹭 雾屿">
+          <h3>深海信号</h3>
+          <p class="meta">白鹭 导演 · 雾屿厅 · 午夜场</p>
+          <p class="desc">跟随一支沉入海沟的探测器，记录它在黑暗中发出的微弱回波。全场静音段较长，建议提前把手机调至飞行模式。</p>
+          <div class="film-actions">
+            <button class="mini liked" data-like="1" data-active="false">♡ 想看 <span>24</span></button>
+            <button class="mini" data-save="2" data-active="false">☆ 收藏</button>
+          </div>
+        </article>
+        <article class="film" data-tags="悬疑" data-key="第七张照片 林澈 夜航">
+          <h3>第七张照片</h3>
+          <p class="meta">林澈 导演 · 夜航厅 · 常规场</p>
+          <p class="desc">一场关于记忆错位的推理。片段式的叙事在暗色影厅里更容易拼出完整图景，散场后贴了便签让观众写下自己的答案。</p>
+          <div class="film-actions">
+            <button class="mini liked" data-like="2" data-active="false">♡ 想看 <span>18</span></button>
+            <button class="mini" data-save="3" data-active="false">☆ 收藏</button>
+          </div>
+        </article>
+        <article class="film" data-tags="治愈" data-key="面馆的六点钟 江迟 沙龙">
+          <h3>面馆的六点钟</h3>
+          <p class="meta">江迟 导演 · 沙龙厅 · 交流场</p>
+          <p class="desc">开在巷口的小面馆，每天六点准时亮灯。放映结束后由导演做十五分钟对谈，像是给这部轻缓作品留了一口气。</p>
+          <div class="film-actions">
+            <button class="mini" data-save="4" data-active="false">☆ 收藏</button>
+          </div>
+        </article>
+        <article class="film" data-tags="老片重映 悬疑" data-key="雾中灯塔 顾时 回声">
+          <h3>雾中灯塔</h3>
+          <p class="meta">顾时 导演 · 回声厅 · 老片重映</p>
+          <p class="desc">黑白摄影的老片，灯塔在雾里的轮廓靠光影撑起来。神秘影院为它重新做了声道校正，海浪声从侧后方上来。</p>
+          <div class="film-actions">
+            <button class="mini liked" data-like="3" data-active="false">♡ 想看 <span>41</span></button>
+            <button class="mini" data-save="5" data-active="false">☆ 收藏</button>
+          </div>
+        </article>
+        <article class="film" data-tags="纪录" data-key="四点钟的风 许言 沙龙">
+          <h3>四点钟的风</h3>
+          <p class="meta">许言 导演 · 沙龙厅 · 纪录场</p>
+          <p class="desc">拍摄团队在戈壁住了四十天，只等一阵风。慢节奏的镜头需要耐心的观众，适合周六下午的空档。</p>
+          <div class="film-actions">
+            <button class="mini" data-save="6" data-active="false">☆ 收藏</button>
+          </div>
+        </article>
+        <article class="film" data-tags="午夜场 治愈" data-key="凌晨两点的电台 温野 雾屿">
+          <h3>凌晨两点的电台</h3>
+          <p class="meta">温野 导演 · 雾屿厅 · 午夜场</p>
+          <p class="desc">一部关于深夜听众的电影。雾屿厅会把灯光降到只剩地灯，观众可以靠在沙发里，把整段对话听完。</p>
+          <div class="film-actions">
+            <button class="mini liked" data-like="4" data-active="false">♡ 想看 <span>52</span></button>
+            <button class="mini" data-save="7" data-active="false">☆ 收藏</button>
+          </div>
+        </article>
+      </div>
+      <p class="empty" id="noResult" hidden>没有匹配的片目，换一个关键词或者切换标签试试。</p>
+    </div>
+  </section>
+
+  <!-- CALENDAR -->
+  <section id="calendar">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">Schedule</span>
+        <h2>神秘影院放映日历</h2>
+        <p>排片按周更新，午夜场在常规场结束后开始，散场时间会提前在票务页标注，方便安排回程。</p>
+      </div>
+      <div class="calendar">
+        <div class="slot">
+          <time datetime="2026-12-24T19:30">12月24日 周四 19:30</time>
+          <span class="hall">夜航厅</span>
+          <p>《第七张照片》常规场，散场后设 20 分钟观众便签墙，写下你猜到的结局。</p>
+        </div>
+        <div class="slot">
+          <time datetime="2026-12-24T22:40">12月24日 周四 22:40</time>
+          <span class="hall">夜航厅</span>
+          <p>《雨夜列车》午夜场，神秘影院闭厅加映，仅 30 席，入场前统一寄存电子设备。</p>
+        </div>
+        <div class="slot">
+          <time datetime="2026-12-25T14:00">12月25日 周五 14:00</time>
+          <span class="hall">回声厅</span>
+          <p>《夏日胶片》修复版重映，映后由影评人做 15 分钟导赏。</p>
+        </div>
+        <div class="slot">
+          <time datetime="2026-12-25T21:00">12月25日 周五 21:00</time>
+          <span class="hall">沙龙厅</span>
+          <p>《面馆的六点钟》交流场，导演江迟到场对谈。</p>
+        </div>
+        <div class="slot">
+          <time datetime="2026-12-26T23:50">12月26日 周六 23:50</time>
+          <span class="hall">雾屿厅</span>
+          <p>《凌晨两点的电台》午夜场，懒人沙发区开放自由选座。</p>
+        </div>
+        <div class="slot">
+          <time datetime="2026-12-27T16:30">12月27日 周日 16:30</time>
+          <span class="hall">沙龙厅</span>
+          <p>《四点钟的风》纪录场，放映后留 10 分钟静场再散场。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MEMBERSHIP -->
+  <section id="membership">
+    <div class="wrap">
+      <div class="member-wrap">
+        <div>
+          <h2>神秘影院·夜行会员</h2>
+          <p>会员不追求折扣最大化，而是把排片主动权交给常客。开卡后可以提前看到下周片单、预留午夜场座位，并在每月一次的主题沙龙里参与选片投票。</p>
+          <ul class="member-list">
+            <li>提前 48 小时查看下周排片与隐藏场次</li>
+            <li>每月 2 次免手续费改签，午夜场同样适用</li>
+            <li>主题沙龙优先报名，含一次免费参与者席位</li>
+            <li>生日当月赠一张回声厅老片重映兑换券</li>
+          </ul>
+        </div>
+        <div class="member-card">
+          <b>¥260</b>
+          <span>年费 · 含 6 张任意场次观影券与全年活动优先权</span>
+          <p style="margin-top:.9rem;font-size:.88rem;color:#b3bade;">首次到店凭手机号登记即可开卡，开卡机位在神秘影院入口右侧，全程约两分钟。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">FAQ</span>
+        <h2>关于神秘影院的常见问题</h2>
+        <p>第一次来神秘影院，可以先看这里；还有疑问可以在页脚留下联系方式。</p>
+      </div>
+      <div class="faq-list">
+        <details class="faq" open>
+          <summary>神秘影院和普通影院有什么不同？</summary>
+          <p>神秘影院每间影厅的亮度、色温和声道都单独设定，排片以气质相近的作品成组出现，午夜场建议提前十分钟入场以完成设备寄存与座位调整。</p>
+        </details>
+        <details class="faq">
+          <summary>午夜场散场后怎么回程？</summary>
+          <p>午夜场散场前会在地铁口方向的出口保留照明，工作人员会在场内广播当日末班公共交通时间。若需要协助安排车辆，可在入场时告知前台。</p>
+        </details>
+        <details class="faq">
+          <summary>可以自带零食吗？</summary>
+          <p>允许携带无强烈气味的食品与饮料，雾屿厅不允许带汤水类。神秘影院在入口左侧设自助饮水台，提供温水与两种茶汤。</p>
+        </details>
+        <details class="faq">
+          <summary>会员的隐藏场次如何查看？</summary>
+          <p>开卡后登录会员页，片单区域的排片日历会自动增加一列标注为「未公开场」的场次，座位在放映前三天开放选择。</p>
+        </details>
+        <details class="faq">
+          <summary>影厅内可以拍摄吗？</summary>
+          <p>神秘影院所有影厅在放映过程中禁止拍摄银幕。散场后的沙龙厅、休息区可以自由记录，分享时建议带上当天片名。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">Visit</span>
+        <h2>到店信息</h2>
+        <p>神秘影院位于星河路 18 号地下一层，从地铁 4 号线星河路站 B 口步行约 6 分钟，入口是一处向下的窄楼梯，门牌只有一块小小的暗色灯箱。</p>
+      </div>
+      <div class="grid-halls">
+        <div class="card" style="padding:1.2rem;">
+          <h3>营业与排片</h3>
+          <p>每日 13:00 至次日 02:00，午夜场通常在各厅末场之后开始。周一的回声厅与沙龙厅用于设备维护，全天仅放晚场。</p>
+        </div>
+        <div class="card" style="padding:1.2rem;">
+          <h3>入场须知</h3>
+          <p>建议提前 10 分钟到场；观影中请将手机调至静音，夜航厅内补光会影响银幕对比度，需要照明可向工作人员借用地面引导灯。</p>
+        </div>
+        <div class="card" style="padding:1.2rem;">
+          <h3>联系与咨询</h3>
+          <p>咨询电话 010-8888 6620，接听时间 12:30 至 23:30。团体与沙龙包场需求请在工作日联系前台，预留三天可用于定制片单。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>神秘影院</h3>
+        <p>一层灯光很暗的入口，四间性格不同的影厅，和一整晚安静的光影。神秘影院期待看到你把一部电影认真看完的样子。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul class="foot-links">
+          <li><a href="#halls">主题影厅</a></li>
+          <li><a href="#films">片单推荐</a></li>
+          <li><a href="#calendar">放映日历</a></li>
+          <li><a href="#membership">会员权益</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>影厅索引</h3>
+        <ul class="foot-links">
+          <li><a href="#halls">夜航厅 · 46 座</a></li>
+          <li><a href="#halls">回声厅 · 22 座</a></li>
+          <li><a href="#halls">雾屿厅 · 懒人沙发</a></li>
+          <li><a href="#halls">沙龙厅 · 可变形</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系方式</h3>
+        <ul class="foot-links">
+          <li>星河路 18 号地下一层</li>
+          <li>010-8888 6620</li>
+          <li>每日 13:00 - 次日 02:00</li>
+          <li><a href="javascript:void(0)" id="copyLink">复制本页链接</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 神秘影院 · 影厅与片单信息保留调整权利</span>
+      <span>神秘影院提醒：观影请提前十分钟入场</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var burger = document.getElementById('burger');
+  var nav = document.getElementById('mainNav');
+  burger.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+    burger.textContent = open ? '✕' : '☰';
+  });
+  nav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      if(window.innerWidth <= 768){
+        nav.classList.remove('open');
+        burger.setAttribute('aria-expanded','false');
+        burger.textContent = '☰';
+      }
+      nav.querySelectorAll('a').forEach(function(x){x.removeAttribute('aria-current');});
+      a.setAttribute('aria-current','true');
+    });
+  });
+
+  /* Toast */
+  var toastEl = document.getElementById('toast');
+  var toastTimer;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 1900);
+  }
+
+  /* 片单筛选 + 搜索 */
+  var grid = document.getElementById('filmGrid');
+  var films = Array.prototype.slice.call(grid.querySelectorAll('.film'));
+  var filters = Array.prototype.slice.call(document.querySelectorAll('.filter'));
+  var search = document.getElementById('filmSearch');
+  var noResult = document.getElementById('noResult');
+  var countEl = document.getElementById('filmCount');
+  var currentFilter = 'all';
+
+  function render(){
+    var q = search.value.trim().toLowerCase();
+    var shown = 0;
+    films.forEach(function(f){
+      var tags = f.dataset.tags || '';
+      var key = (f.dataset.key + ' ' + f.textContent).toLowerCase();
+      var okTag = (currentFilter === 'all') || tags.indexOf(currentFilter) > -1;
+      var okKey = !q || key.indexOf(q) > -1;
+      var show = okTag && okKey;
+      f.style.display = show ? '' : 'none';
+      if(show) shown++;
+    });
+    noResult.hidden = shown !== 0;
+    countEl.textContent = '共 ' + shown + ' 部片目';
+  }
+  filters.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      filters.forEach(function(b){ b.setAttribute('aria-pressed','false'); });
+      btn.setAttribute('aria-pressed','true');
+      currentFilter = btn.dataset.filter;
+      render();
+    });
+  });
+  search.addEventListener('input', render);
+  render();
+
+  /* 想看 / 收藏 状态切换 */
+  grid.addEventListener('click', function(e){
+    var likeBtn = e.target.closest('[data-like]');
+    if(likeBtn){
+      var on = likeBtn.dataset.active === 'true';
+      var span = likeBtn.querySelector('span');
+      var n = parseInt(span.textContent, 10);
+      likeBtn.dataset.active = on ? 'false' : 'true';
+      likeBtn.classList.toggle('liked', !on);
+      span.textContent = on ? n - 1 : n + 1;
+      likeBtn.firstChild.nodeValue = (on ? '♡ 想看 ' : '♥ 已想看 ');
+      toast(on ? '已取消想看' : '已加入想看清单');
+      return;
+    }
+    var saveBtn = e.target.closest('[data-save]');
+    if(saveBtn){
+      var saved = saveBtn.dataset.active === 'true';
+      saveBtn.dataset.active = saved ? 'false' : 'true';
+      saveBtn.textContent = saved ? '☆ 收藏' : '★ 已收藏';
+      toast(saved ? '已取消收藏' : '已收藏到我的片单');
+    }
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){ toast('链接已复制，可分享给同行'); }, function(){ toast('复制失败，请手动复制地址栏链接'); });
+    }else{
+      toast('链接：' + url);
+    }
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 420);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
